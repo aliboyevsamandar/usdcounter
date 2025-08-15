@@ -1,0 +1,13 @@
+ :root {
+     --c1: #4f46e5;
+     --c2: #0ea5a4;
+     --c3: #f59e0b;
+     --c4: #f43f5e;
+     --c5: #10b981;
+     --bg: #0f172a;
+     --card: #0b1220;
+ }
+
+ .accent-ring {
+     box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
+ }
